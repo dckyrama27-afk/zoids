@@ -1,0 +1,6 @@
+{
+  "name": "ECHO OF RAYA",
+  "description": "Game petualangan aksi 3D pasca-apokaliptik berbasis Three.js tentang Nona dan mecha kucing oren otonomnya yang mencari sang adik, Raya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
